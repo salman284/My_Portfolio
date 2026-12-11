@@ -506,6 +506,63 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
                 </div>
               </div>
             )}
+
+            {project.previewType === 'nexora' && (
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
+                <div
+                  style={{
+                    background: 'rgba(56, 189, 248, 0.08)',
+                    border: '1px solid rgba(56, 189, 248, 0.22)',
+                    borderRadius: '12px',
+                    padding: '14px',
+                  }}
+                >
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <div style={{ fontSize: '0.75rem', color: '#38BDF8', fontFamily: 'var(--font-mono)' }}>
+                      DISTRIBUTED CLUSTER CONTROL
+                    </div>
+                    <div className="badge badge-live" style={{ fontSize: '0.68rem', padding: '2px 8px' }}>
+                      Fleet Online
+                    </div>
+                  </div>
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '8px', marginTop: '12px' }} className="project-mockup-grid-3">
+                    {[
+                      ['GPU NODE', 'RTX 3060', '#10B981'],
+                      ['CPU NODE', '12 Cores', '#38BDF8'],
+                      ['CLOUD NODE', 'Ready', '#A78BFA'],
+                    ].map(([label, value, color]) => (
+                      <div key={label} style={{ background: 'rgba(215, 226, 234, 0.03)', padding: '10px', borderRadius: '8px' }}>
+                        <div style={{ fontSize: '0.65rem', color: 'var(--text-dim)' }}>{label}</div>
+                        <div style={{ fontSize: '0.82rem', fontWeight: 700, color, marginTop: '3px' }}>{value}</div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div
+                  style={{
+                    background: 'rgba(215, 226, 234, 0.03)',
+                    border: '1px solid rgba(215, 226, 234, 0.08)',
+                    borderRadius: '12px',
+                    padding: '14px',
+                  }}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
+                    <Cpu size={16} style={{ color: '#38BDF8' }} />
+                    <span style={{ fontSize: '0.82rem', fontWeight: 600, color: '#D7E2EA' }}>
+                      Job // Notebook Analysis
+                    </span>
+                  </div>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', gap: '10px', fontSize: '0.76rem', color: 'var(--text-muted)' }}>
+                    <span>Python & Jupyter</span>
+                    <span style={{ color: '#10B981' }}>Artifacts Ready</span>
+                  </div>
+                  <div style={{ height: '4px', background: 'rgba(215, 226, 234, 0.08)', borderRadius: '999px', marginTop: '10px', overflow: 'hidden' }}>
+                    <div style={{ width: '78%', height: '100%', background: 'linear-gradient(90deg, #38BDF8, #10B981)', borderRadius: '999px' }} />
+                  </div>
+                </div>
+              </div>
+            )}
           </div>
         </div>
       </motion.div>

@@ -11,7 +11,7 @@ export interface ProjectItem {
   githubUrl: string;
   liveDemoUrl?: string;
   accentColor: string;
-  previewType: 'agricultural' | 'food' | 'quiz';
+  previewType: 'agricultural' | 'food' | 'quiz' | 'nexora';
 }
 
 export interface ExperienceItem {

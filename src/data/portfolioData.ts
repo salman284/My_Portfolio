@@ -111,6 +111,28 @@ export const PROJECTS_DATA: ProjectItem[] = [
     liveDemoUrl: 'https://quiz-master-liart.vercel.app/',
     accentColor: '#6366F1',
     previewType: 'quiz'
+  },
+  {
+    id: 'nexora',
+    number: '04',
+    title: 'NEXORA',
+    subtitle: 'Distributed GPU & CPU Computing Platform',
+    category: 'Distributed Systems & Cloud Infrastructure',
+    description:
+      'NEXORA is a distributed computing platform that connects Windows and cloud machines into one worker cluster. It provides a React-based control dashboard, FastAPI backend, and worker agents for scheduling and executing Python scripts, Jupyter notebooks, and GPU-accelerated workloads.',
+    technologies: ['React.js', 'TypeScript', 'FastAPI', 'Python', 'MongoDB Atlas', 'PySide6', 'OpenCL', 'Docker', 'Render', 'Firebase'],
+    features: [
+      '⚡ Graphical single-run, auto-split, and manual task dispatch',
+      '🖥️ Windows desktop worker with hardware discovery and telemetry',
+      '📓 Secure execution support for Python scripts and Jupyter notebooks',
+      '🧠 Notebook plan analysis with explicit execution approval',
+      '📦 Automatic result and artifact bundling into downloadable ZIP files',
+      '🔐 Firebase and bearer-token authentication with cluster pairing'
+    ],
+    githubUrl: 'https://github.com/salman284/NEXORA.git',
+    liveDemoUrl: 'https://nexora-ovke.onrender.com/',
+    accentColor: '#38BDF8',
+    previewType: 'nexora'
   }
 ];
 
